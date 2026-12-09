@@ -11,8 +11,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\..\terraria-modder\src\Core\TerrariaModder.Core.csproj">
+    <ProjectReference Include="..\\..\\..\\terraria-modder\src\Core\TerrariaModder.Core.csproj">
       <Private>false</Private>
     </ProjectReference>
+    <Reference Include="Terraria">
+      <HintPath>..\\..\\..\\terraria-modder\\Terraria\\Terraria.exe</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 </Project>
