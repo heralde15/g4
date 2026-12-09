@@ -1,6 +1,7 @@
 using Terraria;
 using TerrariaModder.Core;
 using TerrariaModder.Core.Config;
+using TerrariaModder.Core.Debug;
 using TerrariaModder.Core.Logging;
 using TerrariaModder.Core.UI;
 using TerrariaModder.Core.UI.Widgets;
@@ -56,7 +57,7 @@ namespace HERO
             _panel.Toggle();
 
             if (_config.ShowStatus)
-                Main.NewText("[HERO] Panel " + (_panel.IsVisible ? "abierto" : "cerrado") + ".", 100, 220, 255);
+                Main.NewText("[HERO] Panel " + (_panel.IsOpen ? "abierto" : "cerrado") + ".", 100, 220, 255);
         }
 
         private void DrawPanel()
@@ -71,16 +72,16 @@ namespace HERO
                 spacing: 7);
 
             layout.SectionHeader("Estado del adaptador");
-            layout.Button("HERO está cargado en TerrariaModder");
-            layout.Button("Framework objetivo: TerrariaModder 0.4.4");
-            layout.Button("Atajo del panel: F8");
+            layout.Label("HERO está cargado en TerrariaModder");
+            layout.Label("Framework objetivo: TerrariaModder 0.4.4");
+            layout.Label("Atajo del panel: F8");
 
             layout.SectionHeader("Módulos en proceso de adaptación");
-            layout.Button("Jugador / Movimiento");
-            layout.Button("Mundo / WorldEdit");
-            layout.Button("Items / Inventario");
-            layout.Button("Teletransporte");
-            layout.Button("Consola / Registros");
+            layout.Label("Jugador / Movimiento — pendiente de portar");
+            layout.Label("Mundo / WorldEdit — pendiente de portar");
+            layout.Label("Items / Inventario — pendiente de portar");
+            layout.Label("Teletransporte — pendiente de portar");
+            layout.Label("Consola / Registros — pendiente de portar");
 
             _panel.EndDraw();
         }
