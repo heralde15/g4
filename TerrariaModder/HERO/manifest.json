@@ -1,0 +1,19 @@
+{
+  "id": "hero",
+  "name": "HERO",
+  "version": "0.1.0",
+  "author": "HERO community",
+  "description": "HERO panel port for TerrariaModder. Initial compatibility shell.",
+  "entry_dll": "HERO.dll",
+  "multiplayer": "optional",
+  "keybinds": [
+    {
+      "id": "toggle-panel",
+      "label": "Toggle HERO Panel",
+      "description": "Open or close the HERO panel",
+      "default": "F8"
+    }
+  ],
+  "framework_version": "0.4.4",
+  "terraria_version": "1.4.5.8"
+}
